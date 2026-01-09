@@ -1,0 +1,2 @@
+´ò°üÃüÁî£º
+pyinstaller --onefile --windowed .\tk4.py
