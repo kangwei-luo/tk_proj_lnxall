@@ -1,2 +1,2 @@
-´ò°üÃüÁî£º
-pyinstaller --onefile --windowed .\tk4.py
+æ‰“åŒ…å‘½ä»¤
+pyinstaller --clean --onefile --windowed --hidden-import=paramiko main.py
