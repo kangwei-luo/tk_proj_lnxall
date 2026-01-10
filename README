@@ -1,0 +1,2 @@
+打包命令
+pyinstaller --clean --onefile --windowed --hidden-import=paramiko main.py
